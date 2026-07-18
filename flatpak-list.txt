@@ -1,0 +1,5 @@
+app.zen_browser.zen
+com.bambulab.BambuStudio
+com.makemkv.MakeMKV
+com.transmissionbt.Transmission
+org.sabnzbd.sabnzbd

@@ -1,0 +1,3 @@
+brother-ql1100
+neofetch
+protonup-qt-bin
